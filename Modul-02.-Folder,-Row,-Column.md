@@ -14,7 +14,7 @@ Saat pertama kali melakukan create project flutter, secara default file dan fold
 Saat dijalankan tampilan awal akan berbentuk seperti ini
 <br>
 
-![image](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/83e76429-1f06-433a-bf51-afa12046fabe)
+![image](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/83e76429-1f06-433a-bf51-afa12046fabe | width=100)
 
 
 
