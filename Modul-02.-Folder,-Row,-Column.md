@@ -13,10 +13,9 @@ Saat pertama kali melakukan create project flutter, secara default file dan fold
 <br>
 Saat dijalankan tampilan awal akan berbentuk seperti ini
 <br>
-
-![image](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/83e76429-1f06-433a-bf51-afa12046fabe =100x100)
-
-
+<img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/8c643dee-0f61-42e3-b62b-411b1f7f3723" width="200">
+<br>
+Bagian atas yang memiliki tampilan *Flutter Demo Home Page* disebut *Appbar*. Sedangkan bagian bawahnya yang berwarna putih disebut *Body*
 
 ## Row
 
