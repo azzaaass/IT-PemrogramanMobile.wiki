@@ -1,1 +1,1 @@
-**Home**
+**[Home](https://github.com/azzaaass/IT-PemrogramanMobile/wiki)**
