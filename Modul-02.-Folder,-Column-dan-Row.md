@@ -105,10 +105,12 @@ class MyHomePage extends StatelessWidget {
 ````
 *Link penjelasan [scaffold](https://chat.openai.com/share/6f641310-b6ef-4323-a2b0-dcb795c2b0e9)
 
-## Row
-Pada umumnya setiap widget yang ada pada flutter hanya dapat memiliki **satu child**. lantas bagaimana jika ingin membuat banyak komponen dalam baris vertikal atau horizontal?
+<img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/c9e82c66-3eab-494a-99bc-2bc310574acb" width="200">
 
-sebelum belajar cara menggunakan row diperlukan pemahaman tentang `child` dan `childern`.
+## Column
+Pada umumnya setiap widget yang ada pada flutter hanya dapat memiliki **satu child**. lantas bagaimana jika ingin membuat banyak komponen dalam baris vertikal atau horizontal? diperlukan **Column** atau **Row**
+
+Namun sebelum belajar cara menggunakan **column** diperlukan pemahaman tentang `child` dan `childern`.
 
 #### Child
 ```` dart
@@ -130,8 +132,48 @@ Row(
 ````
 **Children (jamak)** adalah cara menambahkan banyak **widget** kedalam **widget lainya (parent)**.
 
-Setelah memahami konsep `child` dan `children` seharusnya dapat diketahui bahwa row termasuk widget yang memiliki `children`. Karena dalam sebuah baris pasti memiliki banyak komponen.
+Setelah memahami konsep `child` dan `children` seharusnya dapat diketahui bahwa **Column/Row** termasuk widget yang memiliki `children`. Karena dalam sebuah kolom pasti memiliki banyak komponen.
 
+Percobaan membuat Column
+```` dart
+Column(
+  children: <Widget>[
+    Text('Item 1'),
+    Text('Item 2'),
+    Text('Item 3'),
+  ],
+)
+````
+<img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/c15414b5-8087-4882-8717-09fddfeb8855" width="200">
 
+## Row
+Sama halnya seperti **column** untuk membuat **row** cukup mengganti syntaxnya sebagai berikut :
+```` dart
+Row(
+  children: <Widget>[
+    Text('Item 1'),
+    Text('Item 2'),
+    Text('Item 3'),
+  ],
+)
+````
 
-## Column
+<img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/c1f69667-507e-4eb0-8cde-c63138062f4b" width="200">
+
+## Tugas
+Buatlah biografi singkat tentang diri sendiri yang setidaknya berisi 6 column dan 2 row.
+
+Contoh
+```` plain text
+1. Nama : Alexander Yanto
+2. Kelas : IT 0102
+3. NIM : 1202210000
+4. Alamat : Bojonegoro
+5. Jenis kelamin : Non biner
+6. Alasan keluar telkom : Gaada
+````
+
+**Petunjuk Pengumpulan !**
+1. Screenshots bagian kode penting berserta penjelasanya.
+1. Screenshots tampilan aplikasi boleh menggunakan browser/emulator.
+1. Pengumpulan di elearning dengan format PDF
