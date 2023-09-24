@@ -18,11 +18,12 @@ Saat dijalankan tampilan awal akan berbentuk seperti ini
 Bagian atas yang memiliki tampilan **Flutter Demo Home Page** disebut _Appbar_. Sedangkan bagian bawahnya yang berwarna putih disebut _Body_.
 Kadua Komponen ini masuk kedalam Widget [Material App](https://api.flutter.dev/flutter/material/MaterialApp-class.html).
 
-Perlu diketahui bahwa flutter tersesun atas widget, sehingga seluruh komponen yang ada dalam flutter seperti button, text maupun image adalah suatu widget.
+Perlu diketahui bahwa **flutter tersesun atas widget**, sehingga seluruh komponen yang ada dalam flutter seperti button, text maupun image adalah suatu `widget`.
 
 ## Widget
-Didalam flutter, widget dapat dikelompokan menjadi dua, yaitu stateful dan stateles.
-Contoh stateless widget
+Didalam flutter, widget dapat dikelompokan menjadi dua, yaitu *stateful* dan *stateles*.
+
+**Contoh *stateless widget***
 
 ```` dart
 class MyTextWidget extends StatelessWidget {
@@ -36,7 +37,101 @@ class MyTextWidget extends StatelessWidget {
   }
 }
 ````
+Stateless widget adalah widget yang tidak mengalami perubahan kondisi (*tidak ada yang berubah*). Contohnya suatu title atau button yang memiliki bentuk yang sama ketika program berjalan.
+
+**Contoh *stateful widget***
+````dart
+class CounterWidget extends StatefulWidget {
+  @override
+  _CounterWidgetState createState() => _CounterWidgetState();
+}
+
+class _CounterWidgetState extends State<CounterWidget> {
+  int _counter = 0;
+
+  void _incrementCounter() {
+    setState(() {
+      _counter++;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: <Widget>[
+        Text('Counter: $_counter'),
+        RaisedButton(
+          onPressed: _incrementCounter,
+          child: Text('Increment'),
+        ),
+      ],
+    );
+  }
+}
+````
+Pada stateful widget terdapat method `setState(){}` yang memungkinkan melakukan perubahan saat aplikasi sedang berjalan. Dengan fungsi ini Stateful widget dapat digunakan untuk pembuatan aplikasi yang dinamis.
+
+## Hello world
+````dart
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Flutter Demo',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        useMaterial3: true,
+      ),
+      home: const MyHomePage(),
+    );
+  }
+}
+
+class MyHomePage extends StatelessWidget {
+  const MyHomePage({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text("Aplikasi Hello World"),),
+      body: Center(child: Text("Hello world")),
+    );
+  }
+}
+````
+*Link penjelasan [scaffold](https://chat.openai.com/share/6f641310-b6ef-4323-a2b0-dcb795c2b0e9)
 
 ## Row
+Pada umumnya setiap widget yang ada pada flutter hanya dapat memiliki **satu child**. lantas bagaimana jika ingin membuat banyak komponen dalam baris vertikal atau horizontal?
+
+sebelum belajar cara menggunakan row diperlukan pemahaman tentang `child` dan `childern`.
+
+#### Child
+```` dart
+Container(
+  child: Text('Hello, Flutter!'),
+)
+````
+**Child** (tunggal) adalah cara menambahkan sebuah **widget** kedalam **widget lainya (parent)**. Beberapa contoh widget yang memiliki child adalah Container dan center.
+
+#### Children
+```` dart
+Row(
+  children: <Widget>[
+    Text('Item 1'),
+    Text('Item 2'),
+    Text('Item 3'),
+  ],
+)
+````
+**Children (jamak)** adalah cara menambahkan banyak **widget** kedalam **widget lainya (parent)**.
+
+Setelah memahami konsep `child` dan `children` seharusnya dapat diketahui bahwa row termasuk widget yang memiliki `children`. Karena dalam sebuah baris pasti memiliki banyak komponen.
+
+
 
 ## Column
