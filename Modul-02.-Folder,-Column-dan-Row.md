@@ -146,6 +146,8 @@ Column(
 ````
 <img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/c15414b5-8087-4882-8717-09fddfeb8855" width="200">
 
+*Link penjelasan [column](https://youtu.be/jckqXR5CrPI)
+
 ## Row
 Sama halnya seperti **column** untuk membuat **row** cukup mengganti syntaxnya sebagai berikut :
 ```` dart
@@ -159,6 +161,8 @@ Row(
 ````
 
 <img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/c1f69667-507e-4eb0-8cde-c63138062f4b" width="200">
+
+*Link penjelasan [row](https://api.flutter.dev/flutter/widgets/Row-class.html)
 
 ## Tugas
 Buatlah biografi singkat tentang diri sendiri yang setidaknya berisi 6 column dan 2 row.
