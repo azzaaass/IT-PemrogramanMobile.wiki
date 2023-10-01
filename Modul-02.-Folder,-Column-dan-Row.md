@@ -19,7 +19,7 @@ Bagian atas yang memiliki tampilan **Flutter Demo Home Page** disebut _Appbar_. 
 Kadua Komponen ini masuk kedalam Widget [Material App](https://api.flutter.dev/flutter/material/MaterialApp-class.html).
 
 Perlu diketahui bahwa **flutter tersesun atas widget**, sehingga seluruh komponen yang ada dalam flutter seperti button, text maupun image adalah suatu `widget`.
-
+<!--
 ## Widget
 Didalam flutter, widget dapat dikelompokan menjadi dua, yaitu *stateful* dan *stateles*.
 
@@ -70,6 +70,8 @@ class _CounterWidgetState extends State<CounterWidget> {
 }
 ````
 Pada stateful widget terdapat method `setState(){}` yang memungkinkan melakukan perubahan saat aplikasi sedang berjalan. Dengan fungsi ini Stateful widget dapat digunakan untuk pembuatan aplikasi yang dinamis.
+
+-->
 
 ## Hello world
 ````dart
