@@ -116,5 +116,8 @@ Pada kali ini ada beberapa hal yang harus dilakukan dan berikut contoh pemisahan
   }
 ```
 
+# Penugasan
+Lanjutkan project kemarin dengan menambahkan detail todolist 
+
 
 
