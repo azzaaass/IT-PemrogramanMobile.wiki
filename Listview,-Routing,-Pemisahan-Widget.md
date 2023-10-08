@@ -76,4 +76,45 @@ Dalam Flutter, Anda dapat memisahkan widget menjadi StatelessWidget agar kode le
 Berikut Contoh cara
 * ` Peningkatan Kinerja ` Dengan memisahkan widget, Flutter dapat meminimalkan pembaruan yang diperlukan saat ada perubahan dalam tampilan widget. Ini dapat menghasilkan kinerja yang lebih baik karena Flutter hanya memperbarui bagian yang benar-benar perlu diperbarui.
 
+Pada kali ini ada beberapa hal yang harus dilakukan dan berikut contoh pemisahan widget pada widget button : 
+* Pembuatan widget pada bagian terpisah dari MainApp
+``` class CustomButton extends StatelessWidget {
+  final String text;
+  final Function onPressed;
+
+  CustomButton({required this.text, required this.onPressed});
+
+  @override
+  Widget build(BuildContext context) {
+    return ElevatedButton(
+      onPressed: onPressed,
+      child: Text(text),
+    );
+  }
+}
+ ```
+* Proses pemanggilan pada Class Utama
+``` class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        appBar: AppBar(
+          title: Text('Contoh StatelessWidget'),
+        ),
+        body: Center(
+          child: CustomButton(
+            text: 'Tombol Kustom',
+            onPressed: () {
+              // Logika yang akan dijalankan saat tombol ditekan
+              print('Tombol Kustom Ditekan');
+            },
+          ),
+        ),
+      ),
+    );
+  }
+```
+
+
 
