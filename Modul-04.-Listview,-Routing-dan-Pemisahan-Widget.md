@@ -117,7 +117,7 @@ Pada kali ini ada beberapa hal yang harus dilakukan dan berikut contoh pemisahan
 ```
 
 # Penugasan
-Lanjutkan project kemarin dengan menambahkan detail todolist 
+Lanjutkan project kemarin dengan menambahkan inputan sebanyak 3 jenis data (misal nama,  nim, umur), kemudian buatlah action ketika container pada data di klik maka akan memindah halaman dan menampilkan detail dari data.
 
 
 
