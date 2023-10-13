@@ -10,8 +10,8 @@ Pada contoh layout diatas terdapat 3 buah icon yang memiliki text dibawahnya. Ic
 
 ![image](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/a7c49450-d088-4d53-aebb-aa9664cc259e)
 
-* **Container **= adalah widget yang dapat membungkus widget lain didalamnya. Container biasanya digunakan untuk mengatur warna, tinggi dan element styling dasar lainya.
-* **Column **= Widget layout yang dapat membungkus banyak widget secara vertikal (kebawah)
-* **Row **= Widget layout yang dapat membungkus banyak widget secara horizontal (kesamping)
-* **Text **= Widget untuk menampilkan string
-* **Icon **= Widget yang digunakan untuk menampilkan icon
+* **Container** = adalah widget yang dapat membungkus widget lain didalamnya. Container biasanya digunakan untuk mengatur warna, tinggi dan element styling dasar lainya.
+* **Column** = Widget layout yang dapat membungkus banyak widget secara vertikal (kebawah)
+* **Row** = Widget layout yang dapat membungkus banyak widget secara horizontal (kesamping)
+* **Text** = Widget untuk menampilkan string
+* **Icon** = Widget yang digunakan untuk menampilkan icon
