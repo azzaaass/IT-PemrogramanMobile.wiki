@@ -126,10 +126,11 @@ Lakukan percobaan contoh layout 2 dengan asprak
 
 Contoh :
 
-<img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/64a9ace6-e82b-46f1-bf5c-8ce12761a828" width="70px" </img>
 
-![WhatsApp Image 2023-10-14 at 10 23 01_c1fbb843](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/439d3bc3-389a-406d-83eb-b23a6251b0de)
 
-![WhatsApp Image 2023-10-14 at 10 23 01_ce7c04ea](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/7eb06a5f-caff-4ad7-a6cd-7e4a2edb8b25)
+<img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/64a9ace6-e82b-46f1-bf5c-8ce12761a828" width="300px">
+<img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/439d3bc3-389a-406d-83eb-b23a6251b0de" width="300px">
+<img src="https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/7eb06a5f-caff-4ad7-a6cd-7e4a2edb8b25" width="300px">
+
 
 Refrensi : https://docs.flutter.dev/ui/layout/tutorial
