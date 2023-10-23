@@ -66,6 +66,7 @@ Code diatas merupakan kode mentah yang tidak bisa langsung dicopy. Cobalah untuk
 
 # Tugas
 Buatlah sebuah aplikasi dengan data yang berbentuk list.
+minimal 6 list (data)
 data ini harus dapat ditampilkan dalam bentuk list maupun grid.
 
 Buat juga event onTap, sehingga ketika data tersebut di klik halaman akan berpindah ke detail data
