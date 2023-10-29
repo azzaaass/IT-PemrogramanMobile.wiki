@@ -12,6 +12,45 @@ Jika Anda ingin mendapatkan ukuran media saat ini (misalnya, jendela yang berisi
 
 Meminta media saat ini menggunakan MediaQuery.of akan menyebabkan widget Anda membangun ulang secara otomatis kapan pun MediaQueryData berubah (misalnya, jika pengguna memutar perangkat mereka, atau meregangkan jendela yang berisi).
 
+# Contoh penggunaan MediaQuery untuk mengubah tampilan elemen UI lainnya, misalnya, mengubah ukuran teks berdasarkan lebar layar perangkat:
+```
+import 'package:flutter/material.dart';
+
+void main() => runApp(MyApp());
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: MyHomePage(),
+    );
+  }
+}
+
+class MyHomePage extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    final mediaQuery = MediaQuery.of(context);
+    final screenWidth = mediaQuery.size.width;
+
+    double fontSize = screenWidth < 600 ? 20.0 : 30.0;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Text Size Responsive Example'),
+      ),
+      body: Center(
+        child: Text(
+          'Ukuran teks berubah berdasarkan lebar layar',
+          style: TextStyle(fontSize: fontSize),
+        ),
+      ),
+    );
+  }
+}
+Dalam contoh di atas, kami menggunakan MediaQuery untuk mendapatkan lebar layar perangkat saat ini (screenWidth). Kemudian, kami menentukan ukuran teks berdasarkan lebar layar. Jika lebar layar kurang dari 600 piksel, ukuran teks adalah 20.0, dan jika lebih besar, ukuran teks adalah 30.0. Ini adalah salah satu contoh responsif yang sederhana di mana ukuran teks diubah berdasarkan lebar layar perangkat. Anda dapat mengganti nilai-nilai ini sesuai dengan kebutuhan desain UI Anda.
+
+```
 # Extracting MediaQueryData
 ```
 // ignore_for_file: prefer_const_constructors
