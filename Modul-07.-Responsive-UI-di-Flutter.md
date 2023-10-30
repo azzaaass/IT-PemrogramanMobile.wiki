@@ -248,4 +248,4 @@ Anda akan melihat beberapa widget keren yang mewakili panah yang menunjukkan uku
 ![s1-1](https://github.com/azzaaass/IT-PemrogramanMobile/assets/43565892/b5c8f11e-3a4c-4902-8dd0-d13267c68f76)
 
 # Tugas
-Silahkan lanjutkan project kalian (Boleh tubes ataupun tugas kemarin) dan harus menerapkan penggunaakn MediaQuery. Berikan penjelasan lebih detail dibagian MediaQuery nya.
+
