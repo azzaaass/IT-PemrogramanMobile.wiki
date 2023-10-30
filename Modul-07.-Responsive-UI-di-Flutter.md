@@ -248,4 +248,7 @@ Anda akan melihat beberapa widget keren yang mewakili panah yang menunjukkan uku
 ![s1-1](https://github.com/azzaaass/IT-PemrogramanMobile/assets/43565892/b5c8f11e-3a4c-4902-8dd0-d13267c68f76)
 
 # Tugas
-
+Bukalah projek kemarin, lakukan debug di browser (chrome). Buatlah tampilan aplikasi tersebut menjadi responsive.
+* Lakukan pengetesan dengan menarik ukuran browser ± 20 cm secara horizontal.
+* Kemudian ulangi langkat tersebut namun dengan arah vertikal.
+* Pastikan tampilan tetap rapi.
