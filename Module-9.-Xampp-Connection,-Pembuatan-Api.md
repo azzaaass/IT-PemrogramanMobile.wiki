@@ -3,13 +3,19 @@ API (Antarmuka Pemrograman Aplikasi) adalah kumpulan aturan dan alat yang memung
 
 ## Berikut Cara dan alur pembuatan Api : 
 
-## Import mysql pada database kalian 
-* [Link database](https://drive.google.com/file/d/18GlGMaCfNbhw1r6TKyceWvQP0wPZfMFE/view?usp=sharing)
+1. Import file [MySQL](https://drive.google.com/file/d/18GlGMaCfNbhw1r6TKyceWvQP0wPZfMFE/view?usp=sharing) berikut pada database
 
-# buat api dengan php 
-masukkan file php dibawah ini pada folder local kalian
-* [link php](https://drive.google.com/drive/folders/1cK8-qDwU9IfUg1U0aHyYdAIN67bmkYhH?usp=sharing)
+2. Masukan folder [php](https://drive.google.com/drive/folders/1cK8-qDwU9IfUg1U0aHyYdAIN67bmkYhH?usp=sharing) berikut kedalam local host
 
+3. Download [Postman](https://dl.pstmn.io/download/latest/win64)
+
+4. Buka url folder php pada browser
+
+![image](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/19fe6395-0f3b-4010-a405-56471a86447b)
+
+5. Lakukan manipulasi API menggunakan aplikasi postman
+
+<!--
 # Creating flutter
 buatlah project baru
 ``` flutter create <nama_project> ```
@@ -263,3 +269,4 @@ Berikut Merupakan Tampilan delete :
                   ),
 ```
 
+-->
