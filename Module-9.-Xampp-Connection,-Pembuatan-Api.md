@@ -1,9 +1,9 @@
 # Apa itu API?
 API (Antarmuka Pemrograman Aplikasi) adalah kumpulan aturan dan alat yang memungkinkan aplikasi perangkat lunak untuk berkomunikasi satu sama lain. API menyediakan cara bagi pengembang perangkat lunak untuk mengintegrasikan atau berinteraksi dengan fungsionalitas atau data dari aplikasi atau layanan lain.
 
-# Berikut Cara dan alur pembuatan Api : 
+## Berikut Cara dan alur pembuatan Api : 
 
-# Import mysql pada database kalian 
+## Import mysql pada database kalian 
 * [Link database](https://drive.google.com/file/d/18GlGMaCfNbhw1r6TKyceWvQP0wPZfMFE/view?usp=sharing)
 
 # buat api dengan php 
