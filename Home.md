@@ -6,5 +6,5 @@ Selamat datang di Modul Praktikum Pemrograman Perangkat Bergerak IT
 * [04. Listview, Routing dan Pemisahan Widget](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-04.-Listview,-Routing-dan-Pemisahan-Widget)
 * [05. Layout](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-05.-Layout)
 * [06. List, Grid dalam layout](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-06.-List-&-Grid-dengan-Layout)
-* [Modul 07. Responsive UI di Flutter](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-07.-Responsive-UI-di-Flutter)
+* [07. Responsive UI di Flutter](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-07.-Responsive-UI-di-Flutter)
 * [08. Xampp Connection, CRUD Using Mysql](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Module-9.-Xampp-Connection,-CRUD-using-Mysql)
