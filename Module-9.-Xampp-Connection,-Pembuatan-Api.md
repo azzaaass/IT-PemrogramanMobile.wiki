@@ -29,6 +29,7 @@ flutter pub get
 Kelas CRUD disini berfungsi untuk menyimpan beberapa kelas Create, Read, Update, Delete.
 
 berikut isi dari fungsi class crud
+```
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 
@@ -92,7 +93,7 @@ class CrudService {
     }
   }
 }
-
+```
 
 # Buatlah tampilan untuk melakukan aksi dari class CRUD
 
