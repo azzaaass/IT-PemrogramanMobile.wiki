@@ -61,6 +61,9 @@ class CrudService {
     try {
       final response = await http.put(
         Uri.parse(baseUrl),
+        headers: <String, String>{
+          'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+        },
         body: {
           'id': '655154e4f2cc7',
           'name': nama,
