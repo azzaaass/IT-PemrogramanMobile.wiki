@@ -21,7 +21,7 @@ Buatlah API CRUD dengan isi database sebagai berikut, tambahkan validasi simple 
 ![WhatsApp Image 2023-11-13 at 13 34 45_d77666e4](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/ec7d4d92-2254-42e2-92fa-de117a3e3d08)
 
 
-<!--
+
 # Creating flutter
 buatlah project baru
 ``` flutter create <nama_project> ```
@@ -275,4 +275,3 @@ Berikut Merupakan Tampilan delete :
                   ),
 ```
 
--->
