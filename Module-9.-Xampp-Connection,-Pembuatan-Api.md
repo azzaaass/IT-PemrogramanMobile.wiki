@@ -16,7 +16,7 @@ API (Antarmuka Pemrograman Aplikasi) adalah kumpulan aturan dan alat yang memung
 5. Lakukan manipulasi API menggunakan aplikasi postman
 
 ## Tugas
-Buatlah API dengan isi sebagai berikut, tambahkan validasi simple sesuai keterangan pada contoh.
+Buatlah API CRUD dengan isi database sebagai berikut, tambahkan validasi simple sesuai keterangan pada contoh.
 
 ![WhatsApp Image 2023-11-13 at 13 34 45_d77666e4](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/ec7d4d92-2254-42e2-92fa-de117a3e3d08)
 
