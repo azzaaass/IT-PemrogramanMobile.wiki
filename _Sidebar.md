@@ -5,5 +5,5 @@
 * [05. Layout](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-05.-Layout)
 * [06. List, Grid dalam layout](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-06.-List-&-Grid-dengan-Layout)
 * [07. Responsive UI Di Flutter](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-07.-Responsive-UIs-in-Flutter:-Creating-Fluid-User-Interfaces)
-* [08. XAMPP Connection, CRUD Using MySql ](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Module-08.-Xampp-Connection,-Pembuatan-Api)
+* [08. XAMPP Connection, CRUD Using MySql ](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Module-08.-Xampp-Connection-dan-Pembuatan-Api)
 * [09. XAMPP Connection pada flutter]()
