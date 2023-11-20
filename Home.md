@@ -7,4 +7,5 @@ Selamat datang di Modul Praktikum Pemrograman Perangkat Bergerak IT
 * [05. Layout](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-05.-Layout)
 * [06. List, Grid dalam layout](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-06.-List-&-Grid-dengan-Layout)
 * [07. Responsive UI di Flutter](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-07.-Responsive-UI-di-Flutter)
-* [08. Xampp Connection, CRUD Using Mysql](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Module-08.-Xampp-Connection-dan-Pembuatan-Api)
+* [08. XAMPP Connection, CRUD Using Mysql](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Module-08.-Xampp-Connection-dan-Pembuatan-Api)
+* [09. XAMPP Connection pada flutter](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/09.-XAMPP-Connection-pada-flutter)
