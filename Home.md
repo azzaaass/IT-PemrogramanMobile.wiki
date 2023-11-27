@@ -9,3 +9,4 @@ Selamat datang di Modul Praktikum Pemrograman Perangkat Bergerak IT
 * [07. Responsive UI di Flutter](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Modul-07.-Responsive-UI-di-Flutter)
 * [08. XAMPP Connection, CRUD Using Mysql](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Module-08.-Xampp-Connection-dan-Pembuatan-Api)
 * [09. XAMPP Connection pada flutter](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/09.-XAMPP-Connection-pada-flutter)
+* [10. Auth firebase](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/10.-Auth-Pada-Firebase)
