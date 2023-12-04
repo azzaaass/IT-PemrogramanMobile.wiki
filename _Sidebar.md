@@ -8,3 +8,4 @@
 * [08. XAMPP Connection, CRUD Using MySql ](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Module-08.-Xampp-Connection-dan-Pembuatan-Api)
 * [09. XAMPP Connection pada flutter](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/09.-XAMPP-Connection-pada-flutter)
 *  [10. Auth firebase](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/10.-Auth-Pada-Firebase)
+* [11. Firebase dan Github](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/11.-Firebase-lanjutan-&-Bekerja-dengan-github)
