@@ -47,7 +47,32 @@ Future<void> checkLocationPermission() async {
 # Berikut kode secara lengkap
 
 ```` dart
-bool isLoading = false;
+import 'package:flutter/material.dart';
+import 'package:fluttergeolocation/location.dart';
+import 'package:geolocator/geolocator.dart';
+import 'package:permission_handler/permission_handler.dart';
+
+void main() {
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Geolocator Example',
+      home: MyHomePage(),
+    );
+  }
+}
+
+class MyHomePage extends StatefulWidget {
+  @override
+  _MyHomePageState createState() => _MyHomePageState();
+}
+
+class _MyHomePageState extends State<MyHomePage> {
+  bool isLoading = false;
   Location? location;
   double? latitude;
   double? longitude;
@@ -58,7 +83,13 @@ bool isLoading = false;
     checkLocationPermission();
   }
 
-
+  Future<void> checkLocationPermission() async {
+    LocationPermission permission;
+    permission = await Geolocator.requestPermission();
+    Position position = await Geolocator.getCurrentPosition(
+        desiredAccuracy: LocationAccuracy.high);
+    print(position);
+  }
 
   Future<void> getLocation() async {
     setState(() {
@@ -76,7 +107,6 @@ bool isLoading = false;
 
       latitude = position.latitude;
       longitude = position.longitude;
-      print("Latitude: ${position.latitude}, Longitude: ${position.longitude}");
     } catch (e) {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
@@ -109,4 +139,6 @@ bool isLoading = false;
       ),
     );
   }
+}
+
 ````
