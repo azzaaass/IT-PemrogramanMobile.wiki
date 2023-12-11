@@ -9,3 +9,4 @@
 * [09. XAMPP Connection pada flutter](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/09.-XAMPP-Connection-pada-flutter)
 *  [10. Auth firebase](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/10.-Auth-Pada-Firebase)
 * [11. Firebase dan Github](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/11.-Firebase-lanjutan-&-Bekerja-dengan-github)
+* [12. Geolocator](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Geolocator)
