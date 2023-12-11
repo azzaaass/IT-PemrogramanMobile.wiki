@@ -48,9 +48,7 @@ Future<void> checkLocationPermission() async {
 
 ```` dart
 import 'package:flutter/material.dart';
-import 'package:fluttergeolocation/location.dart';
 import 'package:geolocator/geolocator.dart';
-import 'package:permission_handler/permission_handler.dart';
 
 void main() {
   runApp(MyApp());
@@ -73,7 +71,6 @@ class MyHomePage extends StatefulWidget {
 
 class _MyHomePageState extends State<MyHomePage> {
   bool isLoading = false;
-  Location? location;
   double? latitude;
   double? longitude;
 
