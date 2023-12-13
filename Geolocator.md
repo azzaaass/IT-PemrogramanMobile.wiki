@@ -139,3 +139,8 @@ class _MyHomePageState extends State<MyHomePage> {
 }
 
 ````
+
+# Tugas
+Geolocator : Dokumentasikan kegiatan praktikum geolocator
+Github : Dokumentasikan proses commit dan melakukan solve conflic merge
+
