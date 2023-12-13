@@ -142,5 +142,11 @@ class _MyHomePageState extends State<MyHomePage> {
 
 # Tugas
 Geolocator : Dokumentasikan kegiatan praktikum geolocator
-Github : Dokumentasikan proses commit dan melakukan solve conflic merge
+
+Github : Dokumentasikan proses push dua branch dan melakukan solve conflic merge dari kedua branch tersebut
+
+Output yang diharapkan:
+
+![image](https://github.com/azzaaass/IT-PemrogramanMobile/assets/114791455/78487196-90f7-46fb-b528-e77085e28beb)
+
 
