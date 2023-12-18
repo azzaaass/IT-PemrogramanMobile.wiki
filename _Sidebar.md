@@ -10,3 +10,4 @@
 *  [10. Auth firebase](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/10.-Auth-Pada-Firebase)
 * [11. Firebase dan Github](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/11.-Firebase-lanjutan-&-Bekerja-dengan-github)
 * [12. Geolocator](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/Geolocator)
+* [13. Flutter Plugin](https://github.com/azzaaass/IT-PemrogramanMobile/wiki/13.-Plugin-Flutter)
